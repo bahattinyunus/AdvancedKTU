@@ -1070,3 +1070,7 @@ SOFTWARE.
 Made with ❤️ by Advanced KTU Team
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
